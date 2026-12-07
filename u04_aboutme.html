@@ -1,0 +1,63 @@
+﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><title>About me</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}body{margin:0;font-family:'Inter',sans-serif;color:#1F1724}a{color:inherit;text-decoration:none}
+.s{width:390px;background:#F7F4F9;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.pad{padding:52px 24px 34px;flex:1;display:flex;flex-direction:column;min-height:0}
+h1{font-family:'Manrope',sans-serif;font-size:26px;line-height:1.2;font-weight:800;letter-spacing:-.02em;margin:0}
+h2{font-family:'Manrope',sans-serif;font-size:17px;font-weight:800;margin:0;letter-spacing:-.01em}
+.sub{font-size:14.5px;line-height:1.5;color:#6E6475;margin:8px 0 0}
+.icon{width:44px;height:44px;border-radius:14px;background:#fff;border:1px solid #E7E0EC;display:flex;align-items:center;justify-content:center;flex:none;color:#1F1724;position:relative}
+.icon.dk{background:rgba(42,21,48,.55);border-color:rgba(255,255,255,.22);color:#fff}
+.dot{position:absolute;top:9px;right:10px;width:9px;height:9px;border-radius:50%;background:#C2447A;border:2px solid #fff}
+.bar{height:6px;border-radius:3px;background:#E7E0EC;margin-top:16px}.bar i{display:block;height:6px;background:#3E1F47;border-radius:3px}
+.pv{margin-top:16px;background:#fff;border:1px solid #E7E0EC;border-radius:18px;padding:12px 14px;display:flex;align-items:center;gap:12px}
+.av{width:44px;height:44px;border-radius:50%;background:#3E1F47;color:#D9BC85;font:800 17px 'Manrope',sans-serif;display:flex;align-items:center;justify-content:center;flex:none}
+.pn{display:block;font:700 15px 'Manrope',sans-serif}.pd{display:block;font-size:12.5px;color:#6E6475;margin-top:2px}
+.pct{margin-left:auto;font-size:12px;font-weight:700;color:#3E1F47;background:#EFE7F3;padding:5px 9px;border-radius:999px}
+.lbl{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;margin:0 0 8px}
+.opt{font-size:12px;font-weight:500;color:#6E6475}
+.f{min-height:52px;border:1px solid #DDD3E3;background:#fff;border-radius:14px;padding:0 16px;display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500}
+.f.on{border:2px solid #3E1F47;padding:0 15px}
+.hint{font-size:12.5px;color:#6E6475;margin:8px 0 0;display:flex;gap:6px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.c{height:40px;padding:0 14px;border-radius:12px;border:1px solid #DDD3E3;background:#fff;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.c.on{background:#3E1F47;border-color:#3E1F47;color:#fff}
+.c.add{border-style:dashed;color:#3E1F47;font-weight:600}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#4C4253;background:#F1EAF4;padding:5px 9px;border-radius:8px;white-space:nowrap}
+.segc{display:flex;background:#EDE6F1;border-radius:14px;padding:4px;gap:4px}
+.sb{flex:1;height:42px;border-radius:11px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:600;color:#4C4253}
+.sb.on{background:#3E1F47;color:#fff}
+.tile{position:relative;border-radius:18px;border:1px solid #E7E0EC;background:#fff;padding:16px}
+.tile.on{border:2px solid #3E1F47;background:#F6F0F8;padding:15px}
+.tick{position:absolute;top:14px;right:14px;width:22px;height:22px;border-radius:50%;background:#3E1F47;display:flex;align-items:center;justify-content:center}
+.cta{height:56px;border-radius:16px;background:#3E1F47;color:#fff;font-weight:600;font-size:16px;display:flex;align-items:center;justify-content:center;gap:10px;flex:none}
+.cta.gold{background:#D9BC85;color:#2A1530;font-weight:700}
+.cta.out{background:#fff;color:#3E1F47;border:1px solid #DDD3E3}
+.link{display:block;text-align:center;font-weight:600;font-size:15px;color:#3E1F47;padding:14px 0 0}
+.card{background:#fff;border:1px solid #E7E0EC;border-radius:18px;padding:16px}
+.sec{font:800 15px 'Manrope',sans-serif;margin:0 0 10px;display:flex;justify-content:space-between;align-items:center}
+.sec a{font:600 13px 'Inter',sans-serif;color:#3E1F47}
+.sl{position:relative;height:28px}.sl .tr{position:absolute;left:0;right:0;top:12px;height:4px;border-radius:2px;background:#E7E0EC}
+.sl .fl{position:absolute;top:12px;height:4px;border-radius:2px;background:#3E1F47}
+.sl .th{position:absolute;top:2px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:#fff;border:2px solid #3E1F47;box-shadow:0 1px 4px rgba(31,23,36,.2)}
+.ends{display:flex;justify-content:space-between;font-size:12px;color:#6E6475}
+.tog{width:48px;height:28px;border-radius:14px;position:relative;flex:none;display:inline-block}.tog i{position:absolute;top:3px;width:22px;height:22px;border-radius:50%}
+.nav{position:absolute;left:0;right:0;bottom:0;height:86px;background:#fff;border-top:1px solid #E7E0EC;display:flex;justify-content:space-around;padding:10px 6px 26px;z-index:5}
+.nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600;color:#6E6475;position:relative}
+.nav a.on{color:#3E1F47}.nav a.on .ni{background:#EFE7F3}
+.ni{width:46px;height:30px;border-radius:15px;display:flex;align-items:center;justify-content:center}
+.nb{position:absolute;top:-2px;left:52%;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:#C2447A;color:#fff;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid #fff}
+.badge{min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:#C2447A;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.mi{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #F0EAF3;font-size:15px;font-weight:500}
+.mi.first{border-top:0}
+.mii{width:36px;height:36px;border-radius:11px;background:#EFE7F3;display:flex;align-items:center;justify-content:center;color:#3E1F47;flex:none}
+.tabs{display:flex;gap:6px;overflow:hidden}
+.tb{height:36px;padding:0 14px;border-radius:999px;font-size:13.5px;font-weight:600;color:#4C4253;background:#fff;border:1px solid #E7E0EC;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;flex:none}
+.tb.on{background:#3E1F47;color:#fff;border-color:#3E1F47}
+.row{display:flex;align-items:center;gap:12px}
+.kv{display:flex;flex-direction:column;gap:2px;padding:10px 12px;background:#F7F4F9;border-radius:12px}
+.kv span{font-size:11.5px;color:#6E6475;font-weight:600}.kv b{font-size:14px}
+html{background:#1E1622}body{display:flex;justify-content:center;padding:24px 0}.s{border-radius:36px}</style></head><body><div class="s" style="height:844px;background:#F7F4F9"><div class="pad" style="padding-bottom:110px"><div class="row"><a class="icon" href="u01_profile.html" aria-label="Back"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></a><h1 style="font-size:22px;flex:1">About me</h1><a href="u01_profile.html" style="font-weight:700;color:#3E1F47;font-size:15px">Save</a></div>
+<div class="card" style="margin-top:18px"><p class="lbl" style="font-size:14px">Height<b style="color:#3E1F47">5'5" (165 cm)</b></p><div class="sl"><span class="tr"></span><span class="fl" style="left:0;width:19%"></span><span class="th" style="left:19%"></span></div><div class="ends"><span>140 cm</span><span>272 cm</span></div></div>
+<div class="card" style="margin-top:10px"><p class="lbl" style="font-size:14px">Body shape</p><div class="chips"><span class="c">Slim</span><span class="c on">Average</span><span class="c">Healthy</span></div></div>
+<div class="card" style="margin-top:10px"><p class="lbl" style="font-size:14px">Marital status</p><div class="chips"><span class="c on">Never married</span><span class="c">Divorced</span><span class="c">Widow</span></div></div>
+<div class="card" style="margin-top:10px"><p class="lbl" style="font-size:14px">Bio</p><div class="f" style="height:120px;align-items:flex-start;padding-top:14px;font-size:14px;line-height:1.5">Software engineer who loves reading, cooking for family and weekend hikes.</div><p class="hint" style="justify-content:flex-end">72 / 300</p></div></div><nav class="nav"><a href="d01_discover.html" class=""><span class="ni"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span>Discover</a><a href="d04_foryou.html" class=""><span class="ni"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg></span>For You</a><a href="d05_interest.html" class=""><span class="ni"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>Match<span class=nb>3</span></a><a href="m01_messages.html" class=""><span class="ni"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></span>Messages<span class=nb>2</span></a><a href="u01_profile.html" class="on"><span class="ni"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></span>Profile</a></nav></div></body></html>

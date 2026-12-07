@@ -1,0 +1,176 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Filters</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}body{margin:0;font-family:'Inter',sans-serif;color:#1F1724}a{color:inherit;text-decoration:none}
+.s{width:390px;background:#F7F4F9;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.pad{padding:52px 24px 34px;flex:1;display:flex;flex-direction:column;min-height:0}
+h1{font-family:'Manrope',sans-serif;font-size:26px;line-height:1.2;font-weight:800;letter-spacing:-.02em;margin:0}
+.icon{width:44px;height:44px;border-radius:14px;background:#fff;border:1px solid #E7E0EC;display:flex;align-items:center;justify-content:center;flex:none;color:#1F1724;position:relative;cursor:pointer}
+.lbl{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;font-weight:600;margin:0 0 8px}
+.f{min-height:46px;border:1px solid #DDD3E3;background:#fff;border-radius:14px;padding:0 14px;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.c{height:35px;padding:0 12px;border-radius:10px;border:1px solid #DDD3E3;background:#fff;font-size:12.5px;font-weight:500;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;cursor:pointer;user-select:none;transition:all .15s}
+.c.on{background:#3E1F47;border-color:#3E1F47;color:#fff}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;color:#4C4253;background:#F1EAF4;padding:4px 8px;border-radius:8px;white-space:nowrap}
+.cta{height:52px;border-radius:15px;background:#3E1F47;color:#fff;font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;flex:none;cursor:pointer;border:0}
+.cta.out{background:#fff;color:#3E1F47;border:1px solid #DDD3E3}
+.card{background:#fff;border:1px solid #E7E0EC;border-radius:18px;padding:14px 16px}
+.grp{font:800 11.5px 'Manrope',sans-serif;letter-spacing:.08em;color:#6E6475;text-transform:uppercase;margin:18px 0 8px;display:flex;align-items:center;justify-content:space-between}
+.fblk{padding:12px 0;border-top:1px solid #F0EAF3}
+.fblk.first{padding-top:0;border-top:0}
+.sl{position:relative;height:28px}.sl .tr{position:absolute;left:0;right:0;top:12px;height:4px;border-radius:2px;background:#E7E0EC}
+.sl .fl{position:absolute;top:12px;height:4px;border-radius:2px;background:#3E1F47}
+.sl .th{position:absolute;top:2px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:#fff;border:2px solid #3E1F47;box-shadow:0 1px 4px rgba(31,23,36,.2)}
+.ends{display:flex;justify-content:space-between;font-size:12px;color:#6E6475}
+.tog{width:46px;height:26px;border-radius:13px;position:relative;flex:none;display:inline-block;background:#D8D0DE;cursor:pointer;transition:background .15s}
+.tog i{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:all .15s}
+.tog.on{background:#3E1F47}.tog.on i{left:23px;background:#D9BC85}
+.row{display:flex;align-items:center;gap:12px}
+.trow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid #F0EAF3}
+.trow.first{padding-top:0;border-top:0}
+.trow b{display:block;font-size:13.5px;font-weight:600}.trow span{font-size:12px;color:#6E6475}
+/* Optional filters trigger & add-on pills */
+.opt-banner{width:100%;background:linear-gradient(135deg,#3E1F47,#2A1530);color:#fff;border:0;border-radius:18px;padding:15px 16px;display:flex;align-items:center;gap:12px;text-align:left;cursor:pointer;margin-top:18px}
+.opt-pill{height:34px;padding:0 12px;border-radius:999px;border:1.5px dashed #C7B7D1;background:#fff;color:#3E1F47;font:600 12.5px 'Inter',sans-serif;display:inline-flex;align-items:center;gap:5px;cursor:pointer;transition:all .15s}
+.opt-pill.added{border-style:solid;border-color:#3E1F47;background:#EFE7F3;color:#2A1530}
+.opt-card{display:none;margin-top:10px;animation:fade .16s ease-out}
+.opt-card.open{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.opt-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #F0EAF3}
+.opt-head b{font:800 13.5px 'Manrope',sans-serif;color:#3E1F47}
+.opt-head button{background:none;border:0;color:#6E6475;font-size:12px;font-weight:600;cursor:pointer;padding:2px 6px}
+html{background:#1E1622}body{display:flex;justify-content:center;padding:24px 0}.s{border-radius:36px}</style></head><body><div class="s" style="min-height:844px;background:#F7F4F9"><div class="pad" style="padding-bottom:104px">
+<div class="row"><a class="icon" href="d01_discover.html" aria-label="Back"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></a><div style="flex:1"><h1 style="font-size:22px">Filters</h1><span style="font-size:12px;color:#6E6475" id="activeCount">7 filters active</span></div><button type="button" onclick="resetFilters()" style="background:none;border:0;font-weight:600;color:#3E1F47;font-size:14px;cursor:pointer;padding:6px">Reset all</button></div>
+
+<!-- MAIN FILTERS (ALWAYS VISIBLE) -->
+<p class="grp"><span>Main filters</span><span class="tag" style="background:#EFE7F3;color:#3E1F47;text-transform:none;letter-spacing:0">Always visible</span></p>
+<div class="card">
+<div class="fblk first"><p class="lbl">Age range<b style="color:#3E1F47">26 – 40</b></p><div class="sl"><span class="tr"></span><span class="fl" style="left:15%;width:37%"></span><span class="th" style="left:15%"></span><span class="th" style="left:52%"></span></div><div class="ends"><span>18</span><span>60+</span></div></div>
+<div class="fblk"><p class="lbl">Location</p><div class="f" style="min-height:44px"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#6E6475" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span style="color:#6E6475;font-weight:400;font-size:13.5px">Search city or country</span></div><div class="chips" style="margin-top:8px"><span class="c on">Riyadh, KSA ×</span><span class="c on">Dubai, UAE ×</span><span class="c">Jeddah, KSA</span></div></div>
+<div class="fblk"><p class="lbl">Sect &amp; school of thought</p><div class="chips"><span class="c on">Sunni</span><span class="c">Shia</span><span class="c">Hanafi</span><span class="c">Shafi'i</span><span class="c on">Hanbali</span><span class="c">Maliki</span><span class="c">Other</span></div></div>
+<div class="fblk"><p class="lbl">Marital status</p><div class="chips"><span class="c on">Never married</span><span class="c">Divorced</span><span class="c">Widowed</span><span class="c">Any</span></div></div>
+<div class="fblk"><p class="lbl">Education level</p><div class="chips"><span class="c on">Undergraduate</span><span class="c on">Postgraduate</span><span class="c">PhD</span><span class="c">Any</span></div></div>
+<div class="fblk"><p class="lbl">Height<b style="color:#3E1F47">5'6" – 6'2"</b></p><div class="sl"><span class="tr"></span><span class="fl" style="left:20%;width:55%"></span><span class="th" style="left:20%"></span><span class="th" style="left:75%"></span></div><div class="ends"><span>4'0"</span><span>6'5"+</span></div></div>
+</div>
+
+<!-- OPTIONAL FILTERS (USER CLICKS TO ADD MORE) -->
+<button type="button" class="opt-banner" onclick="toggleAllOptional()">
+<span style="width:40px;height:40px;border-radius:12px;background:rgba(217,188,133,.18);display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9BC85" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></span>
+<span style="flex:1"><b style="display:block;font:800 15px Manrope">Optional filters</b><span style="font-size:12px;color:#D8C9DE">Tap to add faith, family, career, lifestyle &amp; more</span></span>
+<span class="tag" id="optAllBadge" style="background:#D9BC85;color:#2A1530;padding:5px 10px">Show all</span>
+</button>
+
+<!-- Quick-add optional filter pills -->
+<div class="chips" style="margin-top:10px" id="optPills">
+<button type="button" class="opt-pill" data-target="opt-faith" onclick="toggleOpt('opt-faith',this)">+ Faith &amp; practice</button>
+<button type="button" class="opt-pill" data-target="opt-family" onclick="toggleOpt('opt-family',this)">+ Family &amp; children</button>
+<button type="button" class="opt-pill" data-target="opt-origin" onclick="toggleOpt('opt-origin',this)">+ Nationality &amp; origin</button>
+<button type="button" class="opt-pill" data-target="opt-career" onclick="toggleOpt('opt-career',this)">+ Career &amp; income</button>
+<button type="button" class="opt-pill" data-target="opt-body" onclick="toggleOpt('opt-body',this)">+ Body shape</button>
+<button type="button" class="opt-pill" data-target="opt-life" onclick="toggleOpt('opt-life',this)">+ Personality &amp; interests</button>
+<button type="button" class="opt-pill" data-target="opt-trust" onclick="toggleOpt('opt-trust',this)">+ Verification &amp; sorting</button>
+</div>
+
+<!-- Optional Group 1: Faith & Practice -->
+<div class="card opt-card" id="opt-faith">
+<div class="opt-head"><b>Faith &amp; religious practice</b><button type="button" onclick="toggleOpt('opt-faith')">Hide</button></div>
+<div class="fblk first"><p class="lbl">Religious practice</p><div class="chips"><span class="c">Actively practicing</span><span class="c">Practicing</span><span class="c">Moderately practicing</span><span class="c">Learning</span></div></div>
+<div class="fblk"><p class="lbl">Prayer</p><div class="chips"><span class="c">5x daily</span><span class="c">Usually</span><span class="c">Sometimes</span><span class="c">Any</span></div></div>
+<div class="fblk"><p class="lbl">Dietary &amp; habits</p><div class="chips"><span class="c">Strict Halal</span><span class="c">Halal</span><span class="c">Non-smoker</span><span class="c">No preference</span></div></div>
+<div class="fblk"><p class="lbl">Modesty / Dress &amp; Beard</p><div class="chips"><span class="c">Hijab</span><span class="c">Niqab</span><span class="c">Modest dress</span><span class="c">Beard</span><span class="c">No preference</span></div></div>
+</div>
+
+<!-- Optional Group 2: Family & Children -->
+<div class="card opt-card" id="opt-family">
+<div class="opt-head"><b>Marriage, family &amp; children</b><button type="button" onclick="toggleOpt('opt-family')">Hide</button></div>
+<div class="fblk first"><p class="lbl">Marriage timeline</p><div class="chips"><span class="c">Within 6 months</span><span class="c">Within 1 year</span><span class="c">1 – 2 years</span><span class="c">Open</span></div></div>
+<div class="fblk"><p class="lbl">Has children</p><div class="chips"><span class="c">No</span><span class="c">Yes</span><span class="c">Doesn't matter</span></div></div>
+<div class="fblk"><p class="lbl">Wants children</p><div class="chips"><span class="c">Yes</span><span class="c">Maybe</span><span class="c">No</span><span class="c">Doesn't matter</span></div></div>
+<div class="fblk"><p class="lbl">Family / Wali involvement</p><div class="chips"><span class="c">Wali involved early</span><span class="c">Family involved</span><span class="c">Mutual first</span><span class="c">Any</span></div></div>
+<div class="fblk"><p class="lbl">Profile managed by</p><div class="chips"><span class="c">Self</span><span class="c">Guardian / Wali</span><span class="c">Any</span></div></div>
+</div>
+
+<!-- Optional Group 3: Nationality & Origin -->
+<div class="card opt-card" id="opt-origin">
+<div class="opt-head"><b>Nationality, origin &amp; relocation</b><button type="button" onclick="toggleOpt('opt-origin')">Hide</button></div>
+<div class="fblk first"><p class="lbl">Willing to relocate</p><div class="chips"><span class="c">Yes</span><span class="c">Maybe</span><span class="c">No</span><span class="c">Doesn't matter</span></div></div>
+<div class="fblk"><p class="lbl">Nationality / Citizenship</p><div class="chips"><span class="c">Saudi</span><span class="c">Emirati</span><span class="c">Pakistani</span><span class="c">Egyptian</span><span class="c">British</span><span class="c">American</span><span class="c">Any</span></div></div>
+<div class="fblk"><p class="lbl">Ethnicity / Lineage</p><div class="chips"><span class="c">Arab</span><span class="c">Hejazi</span><span class="c">Bedouin</span><span class="c">Hadhrami</span><span class="c">South Asian</span><span class="c">African</span><span class="c">Any</span></div></div>
+<div class="fblk"><p class="lbl">Languages spoken</p><div class="chips"><span class="c">Arabic</span><span class="c">English</span><span class="c">Urdu</span><span class="c">French</span><span class="c">Turkish</span><span class="c">Any</span></div></div>
+<div class="fblk"><p class="lbl">Residency / Legal status</p><div class="chips"><span class="c">Citizen</span><span class="c">Permanent residency</span><span class="c">Work visa</span><span class="c">Student visa</span><span class="c">Any</span></div></div>
+</div>
+
+<!-- Optional Group 4: Career & Income -->
+<div class="card opt-card" id="opt-career">
+<div class="opt-head"><b>Career, profession &amp; income</b><button type="button" onclick="toggleOpt('opt-career')">Hide</button></div>
+<div class="fblk first"><p class="lbl">Profession / Industry</p><div class="chips"><span class="c">Technology</span><span class="c">Medical &amp; Healthcare</span><span class="c">Engineering</span><span class="c">Finance &amp; Legal</span><span class="c">Business</span><span class="c">Education</span><span class="c">Architecture</span><span class="c">Homemaker</span><span class="c">Any</span></div></div>
+<div class="fblk"><p class="lbl">Employment status</p><div class="chips"><span class="c">Employed</span><span class="c">Business owner</span><span class="c">Self-employed</span><span class="c">Student</span><span class="c">Any</span></div></div>
+<div class="fblk"><p class="lbl">Income range<span class="tag" style="background:#F6EEDF;color:#7A5A22">Private match</span></p><div class="chips"><span class="c">SAR 10k+</span><span class="c">SAR 20k+</span><span class="c">SAR 35k+</span><span class="c">No preference</span></div></div>
+</div>
+
+<!-- Optional Group 5: Body Shape -->
+<div class="card opt-card" id="opt-body">
+<div class="opt-head"><b>Appearance</b><button type="button" onclick="toggleOpt('opt-body')">Hide</button></div>
+<div class="fblk first"><p class="lbl">Body shape</p><div class="chips"><span class="c">Slim</span><span class="c">Average</span><span class="c">Healthy</span><span class="c">Any</span></div></div>
+</div>
+
+<!-- Optional Group 6: Personality & Interests -->
+<div class="card opt-card" id="opt-life">
+<div class="opt-head"><b>Personality &amp; interests</b><button type="button" onclick="toggleOpt('opt-life')">Hide</button></div>
+<div class="fblk first"><p class="lbl">Personality traits</p><div class="chips"><span class="c">Family-oriented</span><span class="c">Kind</span><span class="c">Calm</span><span class="c">Ambitious</span><span class="c">Spiritual</span><span class="c">Honest</span><span class="c">Thoughtful</span></div></div>
+<div class="fblk"><p class="lbl">Shared interests</p><div class="chips"><span class="c">Reading</span><span class="c">Travel</span><span class="c">Nature</span><span class="c">Cooking</span><span class="c">Coffee</span><span class="c">Fitness</span><span class="c">Volunteering</span><span class="c">Art</span></div></div>
+</div>
+
+<!-- Optional Group 7: Verification & Sorting -->
+<div class="card opt-card" id="opt-trust">
+<div class="opt-head"><b>Verification &amp; sorting</b><button type="button" onclick="toggleOpt('opt-trust')">Hide</button></div>
+<div class="trow first"><div><b>Photo verified only</b><span>Selfie-verified profiles</span></div><span class="tog" onclick="toggleSw(this)"><i></i></span></div>
+<div class="trow"><div><b>Phone no. verified only</b><span>OTP-verified mobile number</span></div><span class="tog" onclick="toggleSw(this)"><i></i></span></div>
+<div class="trow"><div><b>Recently active</b><span>Online within the last 7 days</span></div><span class="tog" onclick="toggleSw(this)"><i></i></span></div>
+<div class="trow"><div><b>Complete profiles only</b><span>Profile strength 80% or higher</span></div><span class="tog" onclick="toggleSw(this)"><i></i></span></div>
+<div class="fblk" style="margin-top:4px"><p class="lbl">Sort results by</p><div class="chips"><span class="c on">Best match %</span><span class="c">Recently active</span><span class="c">Newest</span><span class="c">Nearest</span></div></div>
+</div>
+
+</div>
+<div style="position:sticky;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #E7E0EC;padding:14px 24px 26px;display:flex;gap:10px;z-index:10"><button type="button" onclick="resetFilters()" class="cta out" style="flex:1">Reset</button><a href="d02_filtered.html" class="cta" style="flex:2">Show 24 matches</a></div></div>
+<script>
+document.querySelectorAll('.c').forEach(el=>{el.addEventListener('click',()=>{el.classList.toggle('on');updateCount();});});
+function toggleSw(el){el.classList.toggle('on');updateCount();}
+function toggleOpt(id, pill){
+  const card=document.getElementById(id);
+  const isOpen=card.classList.toggle('open');
+  const p=pill||document.querySelector('.opt-pill[data-target="'+id+'"]');
+  if(p){
+    p.classList.toggle('added',isOpen);
+    const label=p.textContent.replace(/^[+✓]\s*/,'');
+    p.textContent=(isOpen?'✓ ':'+ ')+label;
+  }
+  syncAllBadge();
+}
+function toggleAllOptional(){
+  const cards=[...document.querySelectorAll('.opt-card')];
+  const anyClosed=cards.some(c=>!c.classList.contains('open'));
+  cards.forEach(c=>{
+    c.classList.toggle('open',anyClosed);
+    const p=document.querySelector('.opt-pill[data-target="'+c.id+'"]');
+    if(p){
+      p.classList.toggle('added',anyClosed);
+      const label=p.textContent.replace(/^[+✓]\s*/,'');
+      p.textContent=(anyClosed?'✓ ':'+ ')+label;
+    }
+  });
+  syncAllBadge();
+}
+function syncAllBadge(){
+  const cards=[...document.querySelectorAll('.opt-card')];
+  const allOpen=cards.every(c=>c.classList.contains('open'));
+  document.getElementById('optAllBadge').textContent=allOpen?'Hide all':'Show all';
+}
+function updateCount(){
+  const n=document.querySelectorAll('.c.on,.tog.on').length;
+  document.getElementById('activeCount').textContent=n+' filters active';
+}
+function resetFilters(){
+  document.querySelectorAll('.c.on,.tog.on').forEach(el=>el.classList.remove('on'));
+  updateCount();
+}
+updateCount();
+</script></body></html>

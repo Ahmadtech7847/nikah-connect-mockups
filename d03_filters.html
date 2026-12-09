@@ -69,8 +69,8 @@ html{background:#1E1622}body{display:flex;justify-content:center;padding:24px 0}
 <button type="button" class="opt-act" onclick="closeAllOptional()"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 15l-6-6-6 6"/></svg>Close</button>
 </div>
 <div class="chips" style="margin-top:12px" id="optPills">
-<button type="button" class="opt-pill" data-target="opt-faith" onclick="toggleOpt('opt-faith',this)">+ Faith &amp; practice</button>
-<button type="button" class="opt-pill" data-target="opt-family" onclick="toggleOpt('opt-family',this)">+ Family &amp; children</button>
+<button type="button" class="opt-pill added" data-target="opt-faith" onclick="toggleOpt('opt-faith',this)">× Faith &amp; practice</button>
+<button type="button" class="opt-pill added" data-target="opt-family" onclick="toggleOpt('opt-family',this)">× Family &amp; children</button>
 <button type="button" class="opt-pill" data-target="opt-origin" onclick="toggleOpt('opt-origin',this)">+ Nationality &amp; origin</button>
 <button type="button" class="opt-pill" data-target="opt-career" onclick="toggleOpt('opt-career',this)">+ Career &amp; income</button>
 <button type="button" class="opt-pill" data-target="opt-body" onclick="toggleOpt('opt-body',this)">+ Body shape</button>
@@ -80,19 +80,19 @@ html{background:#1E1622}body{display:flex;justify-content:center;padding:24px 0}
 </div>
 
 <!-- Optional Group 1: Faith & Practice -->
-<div class="card opt-card" id="opt-faith">
+<div class="card opt-card open" id="opt-faith">
 <div class="opt-head"><b>Faith &amp; religious practice</b><button type="button" class="mini-btn" onclick="clearSection('opt-faith')">Clear</button><button type="button" class="mini-btn close-x" onclick="toggleOpt('opt-faith')" aria-label="Close"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-<div class="fblk first"><p class="lbl">Religious practice</p><div class="chips"><span class="c">Actively practicing</span><span class="c">Practicing</span><span class="c">Moderately practicing</span><span class="c">Learning</span></div></div>
-<div class="fblk"><p class="lbl">Prayer</p><div class="chips"><span class="c">5x daily</span><span class="c">Usually</span><span class="c">Sometimes</span><span class="c">Any</span></div></div>
+<div class="fblk first"><p class="lbl">Religious practice</p><div class="chips"><span class="c on">Actively practicing</span><span class="c">Practicing</span><span class="c">Moderately practicing</span><span class="c">Learning</span></div></div>
+<div class="fblk"><p class="lbl">Prayer</p><div class="chips"><span class="c on">5x daily</span><span class="c">Usually</span><span class="c">Sometimes</span><span class="c">Any</span></div></div>
 <div class="fblk"><p class="lbl">Dietary &amp; habits</p><div class="chips"><span class="c">Strict Halal</span><span class="c">Halal</span><span class="c">Non-smoker</span><span class="c">No preference</span></div></div>
 <div class="fblk"><p class="lbl">Modesty / Dress &amp; Beard</p><div class="chips"><span class="c">Hijab</span><span class="c">Niqab</span><span class="c">Modest dress</span><span class="c">Beard</span><span class="c">No preference</span></div></div>
 </div>
 
 <!-- Optional Group 2: Family & Children -->
-<div class="card opt-card" id="opt-family">
+<div class="card opt-card open" id="opt-family">
 <div class="opt-head"><b>Marriage, family &amp; children</b><button type="button" class="mini-btn" onclick="clearSection('opt-family')">Clear</button><button type="button" class="mini-btn close-x" onclick="toggleOpt('opt-family')" aria-label="Close"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-<div class="fblk first"><p class="lbl">Marriage timeline</p><div class="chips"><span class="c">Within 6 months</span><span class="c">Within 1 year</span><span class="c">1 – 2 years</span><span class="c">Open</span></div></div>
-<div class="fblk"><p class="lbl">Has children</p><div class="chips"><span class="c">No</span><span class="c">Yes</span><span class="c">Doesn't matter</span></div></div>
+<div class="fblk first"><p class="lbl">Marriage timeline</p><div class="chips"><span class="c">Within 6 months</span><span class="c on">Within 1 year</span><span class="c">1 – 2 years</span><span class="c">Open</span></div></div>
+<div class="fblk"><p class="lbl">Has children</p><div class="chips"><span class="c on">No</span><span class="c">Yes</span><span class="c">Doesn't matter</span></div></div>
 <div class="fblk"><p class="lbl">Wants children</p><div class="chips"><span class="c">Yes</span><span class="c">Maybe</span><span class="c">No</span><span class="c">Doesn't matter</span></div></div>
 <div class="fblk"><p class="lbl">Family / Wali involvement</p><div class="chips"><span class="c">Wali involved early</span><span class="c">Family involved</span><span class="c">Mutual first</span><span class="c">Any</span></div></div>
 <div class="fblk"><p class="lbl">Profile managed by</p><div class="chips"><span class="c">Self</span><span class="c">Guardian / Wali</span><span class="c">Any</span></div></div>

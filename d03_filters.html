@@ -31,7 +31,7 @@ h1{font-family:'Manrope',sans-serif;font-size:22px;line-height:1.2;font-weight:8
 .opt-wrap{margin-top:18px;background:#fff;border:1.5px solid #E4D9EC;border-radius:20px;padding:14px 16px}
 .opt-top{display:flex;align-items:center;gap:10px}
 .opt-actions{display:flex;gap:6px;margin-top:10px}
-.opt-act{height:32px;padding:0 11px;border-radius:10px;font:600 12px 'Inter',sans-serif;display:inline-flex;align-items:center;gap:5px;cursor:pointer;border:1px solid #DDD3E3;background:#F7F4F9;color:#3E1F47}
+.opt-act{height:32px;padding:0 10px;border-radius:10px;font:600 11.5px 'Inter',sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:4px;cursor:pointer;border:1px solid #DDD3E3;background:#F7F4F9;color:#3E1F47;white-space:nowrap}
 .opt-act.pri{background:#3E1F47;border-color:#3E1F47;color:#fff}
 .opt-act.clr{background:#FDF2F6;border-color:#F3C6D6;color:#A62D5B}
 .opt-pill{height:34px;padding:0 12px;border-radius:999px;border:1.5px dashed #C7B7D1;background:#FBF9FC;color:#3E1F47;font:600 12.5px 'Inter',sans-serif;display:inline-flex;align-items:center;gap:6px;cursor:pointer;transition:all .15s}
@@ -65,7 +65,7 @@ html{background:#1E1622}body{display:flex;justify-content:center;padding:24px 0}
 </div>
 <div class="opt-actions">
 <button type="button" class="opt-act pri" id="optAllBtn" onclick="toggleAllOptional()">+ Show all</button>
-<button type="button" class="opt-act clr" onclick="clearOptionalOnly()"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Unchoose optional</button>
+<button type="button" class="opt-act clr" onclick="clearOptionalOnly()"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Clear optional</button>
 <button type="button" class="opt-act" onclick="closeAllOptional()"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 15l-6-6-6 6"/></svg>Close</button>
 </div>
 <div class="chips" style="margin-top:12px" id="optPills">
